@@ -1,0 +1,20 @@
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+
+Date: 2026-12-30
+Paper: odd-lollipop-dumbbell-resistance-diameter-minimax
+
+1. Theorem 1 (Lollipop C_L + P_r):
+   - Boundary L = 3 (smallest odd cycle, m = 1): d_1 = sqrt(3), h(3) = (1+sqrt(3))/2, z_1 = (sqrt(3)-1)/2 > 0, c_far > 0, verified in Lean 4 (scalar bounds), C99 exact Q(sqrt(3)), and 50-digit mpmath (C_3+P_1 -> 5.598076211353).
+   - Boundary L = 4 (smallest even cycle, m = 2): h(4) = 2, S = r + 2, plateau alpha_1 in [2/3, 4/3] verified in C99 (exact boundary alpha_1 = 2/3 passes with attained=2, while alpha_1 = 2/3 - 1/100 fails with rc=4) and 50-digit mpmath (endpoints alpha_min = 2(m-1)/(2m-1) and alpha_max = 2m/(2m-1) exact to < 1e-48, +/- 1e-10 outside strictly > R_opt for C_4+P_1, C_6+P_1, C_8+P_1).
+   - Boundary r = 1 vs r = 0 (isolated cycle): r = 1 holds cleanly (1/(4 z_1) = (sqrt(3)+1)/4 < 1 <= r); at r = 0 (isolated C_3), diam_R^* = 2 > h(3)^2 = 1 + sqrt(3)/2, confirming r >= 1 is sharp and necessary in Theorem 1.
+
+2. Theorem 2 (Dumbbell C_{L_1} - P_r - C_{L_2}):
+   - Boundary r = 0 (cut-vertex figure-eight join C_{L_1} . C_{L_2}): verified exact in C99 for C_3.C_3, C_3.C_5, C_4.C_5 and 50-digit mpmath for C_5.C_7 because h(L_2) >= h(3) > 1 > 1/(4 z_1) absorbs the intra-cycle quarter-perimeter bound.
+   - Boundary mixed parities (C_4 - P_1 - C_5, C_4 . C_5): verified in Lean 4 (scalar coupling), C99 over Q(sqrt(15)), and 50-digit mpmath.
+   - Boundary distinct odd radicals (C_3 - P_1 - C_5, C_3 . C_5): verified in C99 over Q(sqrt(3), sqrt(15)) and 50-digit mpmath.
+
+3. Theorem 3 & Lemmas (Algebraic identity & all-pairs domination):
+   - Boundary z -> 0^+ (zero-far-edge limit): Phi_m(z) -> 2m^2, and optimal single-edge-cut spanning-tree diameter R_tree(L, r) > (r + h(L))^2 for all L >= 3, r >= 1 (including odd branches and even antipodal-cut 3-leg trees on C_4+P_1 -> 11.656854 and C_6+P_2 -> 33.970563 verified in verify.py; C99 selftest rejects exact zero far-edge and near-zero far-edge on C_3+P_1, and suboptimal rational allocation on C_5+P_1).
+   - Boundary positivity: c_e > 0 enforced on all edges (exact zero far-edge rejected with rc=1 and near-zero far-edge rejected with rc=4 in C99 selftest; tested by 10,500 random simplex trials with 0 violations).
+
+Status: PASS

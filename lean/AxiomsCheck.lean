@@ -1,0 +1,19 @@
+import Mathlib
+import OddLollipopMinimax
+
+#print axioms OddLollipopMinimax.odd_cycle_surd_minimax_identity
+#print axioms OddLollipopMinimax.odd_cycle_surd_minimax_ineq
+#print axioms OddLollipopMinimax.odd_cycle_surd_minimax_eq_iff
+#print axioms OddLollipopMinimax.inv_midpoint_le
+#print axioms OddLollipopMinimax.inv_midpoint_eq_iff
+#print axioms OddLollipopMinimax.sq_div_convex
+#print axioms OddLollipopMinimax.arm_cauchy_schwarz
+#print axioms OddLollipopMinimax.arm_cauchy_schwarz_eq
+#print axioms OddLollipopMinimax.odd_cycle_block_lower_bound
+#print axioms OddLollipopMinimax.odd_cycle_block_eq_iff
+#print axioms OddLollipopMinimax.even_cycle_block_lower_bound
+#print axioms OddLollipopMinimax.dumbbell_lower_bound
+#print axioms OddLollipopMinimax.lollipop_lower_bound
+#print axioms OddLollipopMinimax.odd_cycle_joint_to_vertex_le
+#print axioms OddLollipopMinimax.odd_cycle_all_pairs_dominated
+#print axioms OddLollipopMinimax.dumbbell_all_pairs_cycle_bound

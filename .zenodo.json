@@ -1,0 +1,32 @@
+{
+  "title": "Exact Resistance Diameter Minimax on Odd/Even Lollipops and Unified Dumbbells Under Unit Conductance Budget",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/odd-lollipop-dumbbell-resistance-diameter-minimax",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Given a connected finite graph G = (V, E), we minimize the resistance diameter max_{u,v} R_eff(u, v; c) over all positive edge-conductance allocations summing to 1. For cycle length L &gt;= 3, define h(2m) = m and h(2m+1) = (1 + sqrt(4m^2 - 1))/2. We prove that every lollipop C_L + P_r (r &gt;= 1) has exact minimax resistance diameter (r + h(L))^2, uniquely attained on odd cycles C_{2m+1} + P_r by a quadratic-surd allocation retaining strictly positive far-edge conductance z/(d(r + h(2m+1))) where d = sqrt(4m^2 - 1) and z = (d - 1)/2. This strictly beats every spanning-tree limit obtained by deleting a cycle edge and (r + m + 1/2)^2. We extend the exact formula (r + h(L_1) + h(L_2))^2 to all unified odd, even, and mixed dumbbells C_{L_1} - P_r - C_{L_2} (r &gt;= 0), proving uniqueness when both cycles are odd and characterizing the flat arm-asymmetry plateau when an even cycle is present. Sixteen scalar algebraic and variational statements are formalized in Lean 4, and 16 conductance allocations across 15 benchmark graphs (with 5 paired sabotage controls) are certified by a zero-libm exact quadratic-field C99 solver alongside 50-digit checks across 19 benchmark graphs and 10,500 random trials.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "effective resistance",
+    "resistance diameter",
+    "minimax optimization",
+    "lollipop graph",
+    "dumbbell graph",
+    "odd cycle",
+    "electrical networks"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,36 @@
+=== 1. 50-digit mpmath and NumPy benchmark verification ===
+PASS C_3+P_1: R_opt=5.598076211353, R_tree=6.000000, R_half=6.250000, R_unif=6.666667, err_mp=0.00e+00, np_ok=True
+PASS C_3+P_2: R_opt=11.330127018922, R_tree=11.656854, R_half=12.250000, R_unif=13.333333, err_mp=0.00e+00, np_ok=True
+PASS C_5+P_1: R_opt=11.809475019311, R_tree=18.000000, R_half=12.250000, R_unif=13.200000, err_mp=2.14e-50, np_ok=True
+PASS C_5+P_2: R_opt=19.682458365519, R_tree=24.000000, R_half=20.250000, R_unif=22.400000, err_mp=4.28e-50, np_ok=True
+PASS C_7+P_1: R_opt=19.874119674649, R_tree=38.000000, R_half=20.250000, R_unif=21.714286, err_mp=4.28e-50, np_ok=True
+PASS C_9+P_3: R_opt=55.780388766178, R_tree=82.000000, R_half=56.250000, R_unif=62.666667, err_mp=1.71e-49, np_ok=True
+PASS C_4+P_1: R_opt=9.000000000000, R_tree=11.656854, R_unif=10.000000, err_mp=0.00e+00, np_ok=True
+PASS C_6+P_2: R_opt=25.000000000000, R_tree=33.970563, R_unif=28.000000, err_mp=0.00e+00, np_ok=True
+PASS C_8+P_2: R_opt=36.000000000000, R_tree=57.844410, R_unif=40.000000, err_mp=0.00e+00, np_ok=True
+PASS C_3-P_1-C_3: R_opt=13.928203230276, R_unif=16.333333, err_mp=2.14e-50, np_ok=True
+PASS C_3-P_1-C_5: R_opt=23.064170273802, R_unif=25.800000, err_mp=4.28e-50, np_ok=True
+PASS C_5-P_1-C_5: R_opt=34.491933384830, R_unif=37.400000, err_mp=1.71e-49, np_ok=True
+PASS C_4-P_1-C_5: R_opt=29.555441711726, R_unif=32.000000, err_mp=4.28e-50, np_ok=True
+PASS C_4-P_1-C_6: R_opt=36.000000000000, R_unif=38.500000, err_mp=0.00e+00, np_ok=True
+PASS C_7-P_2-C_9: R_opt=98.538714912628, R_unif=106.857143, err_mp=3.42e-49, np_ok=True
+PASS C_3.C_3: R_opt=7.464101615138, R_unif=8.000000, err_mp=0.00e+00, np_ok=True
+PASS C_3.C_5: R_opt=14.459136120026, R_unif=14.933333, err_mp=0.00e+00, np_ok=True
+PASS C_4.C_5: R_opt=19.682458365519, R_unif=19.800000, err_mp=4.28e-50, np_ok=True
+PASS C_5.C_7: R_opt=34.745502366697, R_unif=34.971429, err_mp=0.00e+00, np_ok=True
+
+=== 2. Adversarial random simplex & local perturbation checks ===
+PASS adversarial C_3+P_1: 1500 trials, min(R_try - R_opt) = 4.042e-03
+PASS adversarial C_3+P_2: 1500 trials, min(R_try - R_opt) = 1.822e-02
+PASS adversarial C_5+P_1: 1500 trials, min(R_try - R_opt) = 2.216e-02
+PASS adversarial C_3-P_1-C_3: 1500 trials, min(R_try - R_opt) = 7.274e-02
+PASS adversarial C_3-P_1-C_5: 1500 trials, min(R_try - R_opt) = 1.734e-01
+PASS adversarial C_4-P_1-C_5: 1500 trials, min(R_try - R_opt) = 1.031e-01
+PASS adversarial C_3.C_3: 1500 trials, min(R_try - R_opt) = 6.060e-02
+
+=== 3. Even-cycle plateau boundary check (C_4+P_1, C_6+P_1, C_8+P_1, 50-digit endpoints) ===
+PASS plateau C_4+P_1: alpha_min=0.666667, 50-digit endpoints exact (<1e-48), +/-1e-10 outside strictly > R_opt
+PASS plateau C_6+P_1: alpha_min=0.800000, 50-digit endpoints exact (<1e-48), +/-1e-10 outside strictly > R_opt
+PASS plateau C_8+P_1: alpha_min=0.857143, 50-digit endpoints exact (<1e-48), +/-1e-10 outside strictly > R_opt
+
+ALL PYTHON CHECKS PASSED (max_mp_err=3.42e-49, max_np_ok=True, adv_trials=10500)

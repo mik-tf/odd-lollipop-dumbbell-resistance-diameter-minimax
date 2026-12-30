@@ -1,0 +1,135 @@
+⚠ [18250/18256] Replayed OddLollipopMinimax.Basic
+warning: OddLollipopMinimax/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18256] Ran OddLollipopMinimax.Basic:irArts
+warning: OddLollipopMinimax/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18256] Replayed OddLollipopMinimax.LollipopDumbbell
+warning: OddLollipopMinimax/LollipopDumbbell.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18256] Ran OddLollipopMinimax.LollipopDumbbell:irArts
+warning: OddLollipopMinimax/LollipopDumbbell.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18256 jobs).
+'OddLollipopMinimax.odd_cycle_surd_minimax_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.odd_cycle_surd_minimax_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.odd_cycle_surd_minimax_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.inv_midpoint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.inv_midpoint_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.sq_div_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.arm_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.arm_cauchy_schwarz_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.odd_cycle_block_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.odd_cycle_block_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.even_cycle_block_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.dumbbell_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.lollipop_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.odd_cycle_joint_to_vertex_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.odd_cycle_all_pairs_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLollipopMinimax.dumbbell_all_pairs_cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "7ad44db3a52171c91d7c80ef67eae4ab3b14d71b4dabf565e9b2d3361625c387",
+  "lines": 119,
+  "theorems": [
+    "OddLollipopMinimax.odd_cycle_surd_minimax_identity",
+    "OddLollipopMinimax.odd_cycle_surd_minimax_ineq",
+    "OddLollipopMinimax.odd_cycle_surd_minimax_eq_iff",
+    "OddLollipopMinimax.inv_midpoint_le",
+    "OddLollipopMinimax.inv_midpoint_eq_iff",
+    "OddLollipopMinimax.sq_div_convex",
+    "OddLollipopMinimax.arm_cauchy_schwarz",
+    "OddLollipopMinimax.arm_cauchy_schwarz_eq",
+    "OddLollipopMinimax.odd_cycle_block_lower_bound",
+    "OddLollipopMinimax.odd_cycle_block_eq_iff",
+    "OddLollipopMinimax.even_cycle_block_lower_bound",
+    "OddLollipopMinimax.dumbbell_lower_bound",
+    "OddLollipopMinimax.lollipop_lower_bound",
+    "OddLollipopMinimax.odd_cycle_joint_to_vertex_le",
+    "OddLollipopMinimax.odd_cycle_all_pairs_dominated",
+    "OddLollipopMinimax.dumbbell_all_pairs_cycle_bound"
+  ],
+  "modules": [
+    "OddLollipopMinimax"
+  ],
+  "axioms": {
+    "OddLollipopMinimax.odd_cycle_surd_minimax_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.odd_cycle_surd_minimax_ineq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.odd_cycle_surd_minimax_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.inv_midpoint_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.inv_midpoint_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.sq_div_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.arm_cauchy_schwarz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.arm_cauchy_schwarz_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.odd_cycle_block_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.odd_cycle_block_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.even_cycle_block_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.dumbbell_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.lollipop_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.odd_cycle_joint_to_vertex_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.odd_cycle_all_pairs_dominated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OddLollipopMinimax.dumbbell_all_pairs_cycle_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,3 @@
+FMA=0 (objdump -d cert_O2)
+-O0 == -O2 == UBSan (sha256=9c659fe7905fe3a74b3b4b1c358030545f71bdf9b19d891ca91e67b8a6f37197)
+C99 certifier passed: 16 conductance allocations across 15 benchmark graphs, 5/5 paired sabotage mutants rejected

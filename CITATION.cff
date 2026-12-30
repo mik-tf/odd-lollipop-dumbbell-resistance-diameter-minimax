@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or research paper, please cite it as below."
+title: "odd-lollipop-dumbbell-resistance-diameter-minimax"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/odd-lollipop-dumbbell-resistance-diameter-minimax"
+license: MIT
+keywords:
+  - effective resistance
+  - resistance diameter
+  - minimax optimization
+  - lollipop graph
+  - dumbbell graph
+  - odd cycle
+  - electrical networks
+preferred-citation:
+  type: article
+  title: "Exact Resistance Diameter Minimax on Odd/Even Lollipops and Unified Dumbbells Under Unit Conductance Budget"
+  authors:
+    - family-names: Perreault
+      given-names: Michaël
+      orcid: "https://orcid.org/0009-0003-0017-7658"
+      affiliation: Independent researcher
+  year: 2026
+  license: CC-BY-4.0
