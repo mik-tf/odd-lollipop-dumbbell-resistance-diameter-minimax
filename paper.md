@@ -2,7 +2,7 @@
 title: "Exact Resistance Diameter Minimax on Odd/Even Lollipops and Unified Dumbbells Under Unit Conductance Budget"
 description: "We determine the exact unit-budget minimax resistance diameter on all lollipops and unified odd, even, and mixed dumbbells. Unlike even cycles, odd cycles require a strictly positive quadratic-surd far-edge conductance beating every spanning-tree limit, certified across Lean 4 scalar bounds, exact C99 graphs, and 50-digit checks."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 05C50 (primary); 05C12, 90C25, 94C05 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822595](https://doi.org/10.5281/zenodo.25822595). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -351,7 +351,7 @@ With respect to mathematical scope, Theorems \ref{thm:lollipop} and \ref{thm:dum
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/odd-lollipop-dumbbell-resistance-diameter-minimax; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/odd-lollipop-dumbbell-resistance-diameter-minimax (DOI: 10.5281/zenodo.25822595).
 
 All verification artifacts can be reproduced from the repository root:
 

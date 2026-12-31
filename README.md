@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822595](https://doi.org/10.5281/zenodo.25822595))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822595.svg)](https://doi.org/10.5281/zenodo.25822595)
 
 For any connected graph $G = (V, E)$, the resistance diameter $\mathrm{diam}_R(G, c) = \max_{u, v \in V} R_{\mathrm{eff}}(u, v; c)$ measures the worst-case effective electrical resistance across positive edge conductances summing to one. We determine the exact minimax resistance diameter on all odd-cycle and even-cycle lollipops $C_L + P_r$ ($L \ge 3$, $r \ge 1$) and all unified odd, even, and mixed dumbbells $C_{L_1} - P_r - C_{L_2}$ ($L_1, L_2 \ge 3$, $r \ge 0$, including the cut-vertex join $r = 0$).
 
@@ -41,7 +43,7 @@ The Lean 4 library `OddLollipopMinimax` builds with zero `sorry`s and standard a
 
 ## Cite as
 
-Michaël Perreault, *Exact Resistance Diameter Minimax on Odd/Even Lollipops and Unified Dumbbells Under Unit Conductance Budget*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Exact Resistance Diameter Minimax on Odd/Even Lollipops and Unified Dumbbells Under Unit Conductance Budget*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

@@ -2,7 +2,7 @@
 title: "Why cutting the far edge hurts: optimal unit-budget wiring on lollipops and dumbbells"
 description: "A plain-language introduction to the paper: how to wire conductances on cycle-and-path bottleneck graphs under a unit total conductance budget to minimize worst-case electrical resistance, and why odd cycles refuse to collapse to a tree."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Optimal unit-budget wiring on lollipops and dumbbells"
 
 **Keywords.** electrical networks; effective resistance; resistance diameter; odd cycles; lollipop graphs; dumbbell graphs.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822595](https://doi.org/10.5281/zenodo.25822595). This text is licensed under CC BY 4.0.*
 
 # Electrical resistance as a bottleneck measure {#sec.intro}
 
